@@ -1,0 +1,49 @@
+# Sito statico: nessuna build, si pubblica la cartella principale
+[build]
+  publish = "."
+
+# Vecchi indirizzi del sito Wix → nuove pagine
+# (/servizi, /contatti, /dicono-di-noi e /privacy restano uguali: Netlify aggiunge da solo la barra finale)
+[[redirects]]
+  from = "/whitstleblowing"
+  to = "/odv/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cookies"
+  to = "/cookie/"
+  status = 301
+  force = true
+
+# Intestazioni di sicurezza
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self'; style-src-attr 'unsafe-inline'; script-src 'self'; font-src 'self'; frame-src https://www.youtube-nocookie.com https://player.vimeo.com; media-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'"
+
+# Cache lunga per font e immagini, nessuna cache per CSS e JS (versionati con ?v=)
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
