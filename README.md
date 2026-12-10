@@ -23,7 +23,7 @@ Quando si modifica `css/site.css` o `js/site.js`, aggiornare il parametro `?v=` 
 - `quotazione` (home e contatti): nome, azienda, email, telefono, servizio, messaggio, privacy, più i campi nascosti `lingua`, `pagina` e `bussola` (consiglio dato dalla Bussola dei servizi). Honeypot `bot-field`.
 - `segnalazione-odv` (pagina ODV): stessi campi del modulo del sito precedente.
 
-Dopo il primo deploy: Netlify → Forms → attivare il rilevamento dei moduli e impostare le notifiche email verso l'indirizzo dello studio.
+Netlify → Forms: rilevamento dei moduli attivo, notifiche email di entrambi i moduli verso erretitanzi@gmail.com (casella letta solo dal titolare).
 
 ## Video
 
@@ -37,4 +37,4 @@ Nessun cookie e nessuno script di tracciamento. Statistiche con Netlify Analytic
 
 - La foto della sede è un fotogramma di Google Street View ripreso dal sito precedente: va sostituita con una foto propria.
 - Testi legali (privacy e cookie) ripresi dal sito precedente e aggiornati: da far verificare a un consulente.
-- Servizio F-gas: descrizione da fornire (segnaposto nella pagina Sicurezza sul lavoro).
+- Giorni di apertura (lunedì–venerdì) da confermare con il titolare.
