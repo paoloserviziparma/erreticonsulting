@@ -37,4 +37,3 @@ Nessun cookie e nessuno script di tracciamento. Statistiche con Netlify Analytic
 
 - La foto della sede è un fotogramma di Google Street View ripreso dal sito precedente: va sostituita con una foto propria.
 - Testi legali (privacy e cookie) ripresi dal sito precedente e aggiornati: da far verificare a un consulente.
-- Giorni di apertura (lunedì–venerdì) da confermare con il titolare.
