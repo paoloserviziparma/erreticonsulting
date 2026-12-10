@@ -155,9 +155,14 @@
         if (!form) return;
         var sel = form.querySelector('[name=servizio]');
         if (sel) sel.value = r.group;
-        var msg = form.querySelector('[name=messaggio]');
+        var msg = form.querySelector('[name=commenti]');
+        if (msg && !msg.value) msg.value = 'Dalla Bussola dei servizi: ' + r.pick + '.\n';
         var az = compass.querySelector('[name=b_azienda]');
-        if (msg && !msg.value) msg.value = 'Dalla Bussola dei servizi: ' + r.pick + '.' + (az && az.value ? ' Azienda: ' + az.value + '.' : '') + '\n';
+        var rs = form.querySelector('[name=ragione-sociale]');
+        if (az && az.value && rs && !rs.value) rs.value = az.value;
+        var SETTORI = { metalmeccanica: 'Metalmeccanica e carpenteria', serramenti: 'Serramenti e strutture in acciaio', alimentare: 'Alimentare e logistica' };
+        var st = form.querySelector('[name=settore]');
+        if (st && !st.value && SETTORI[answers.settore]) st.value = SETTORI[answers.settore];
         var src = form.querySelector('[name=bussola]');
         if (src) src.value = r.pick;
       };

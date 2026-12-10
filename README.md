@@ -20,14 +20,14 @@ Quando si modifica `css/site.css` o `js/site.js`, aggiornare il parametro `?v=` 
 
 ## Moduli (Netlify Forms)
 
-- `quotazione` (home e contatti): nome, azienda, email, telefono, servizio, messaggio, privacy, più i campi nascosti `lingua`, `pagina` e `bussola` (consiglio dato dalla Bussola dei servizi). Honeypot `bot-field`.
+- `quotazione` (home e contatti): le stesse domande del questionario del sito precedente (servizio, consulenza precedente, dipendenti, settore, anni nel settore, efficienza, commenti, ragione sociale, referente, indirizzo, telefono, email, privacy, consenso marketing), più i campi nascosti `lingua`, `pagina` e `bussola` (consiglio dato dalla Bussola dei servizi). Honeypot `bot-field`.
 - `segnalazione-odv` (pagina ODV): stessi campi del modulo del sito precedente.
 
 Netlify → Forms: rilevamento dei moduli attivo, notifiche email di entrambi i moduli verso erretitanzi@gmail.com (casella letta solo dal titolare).
 
 ## Video
 
-La sezione video non è pubblicata finché manca un link all'intervista Story Time. Lo script supporta già la finestra con caricamento al clic: un pulsante con `data-video="https://www.youtube-nocookie.com/embed/ID"` (oppure Vimeo con `?dnt=1`, oppure un `.mp4` locale) e il blocco `#video-modal`.
+Intervista Story Time in home (`#intervista`): il video si carica solo al clic in una finestra. La sorgente è nel pulsante `data-video`: un `.mp4` locale in `video/` oppure `https://www.youtube-nocookie.com/embed/ID?autoplay=1` (o Vimeo con `?dnt=1`).
 
 ## Statistiche e cookie
 
