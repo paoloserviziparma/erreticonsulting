@@ -10,9 +10,13 @@
 
 ## Servizi
 - [Sistemi di gestione e certificazioni](https://www.erreticonsulting.com/servizi/sistemi-di-gestione/): ISO 9001, ISO 14001, ISO 45001, ISO/IEC 27001:2022, ISO 37001, EN 9100, audit integrati, modello di organizzazione, gestione e controllo (MOCG) ai sensi del D.Lgs 231/2001 e incarico di Organismo di Vigilanza. Il certificato è rilasciato da un ente accreditato Accredia scelto con la Direzione (collaborazioni con DNV, CSQ, Kiwa Cermet).
+- [Modello 231 e Organismo di Vigilanza](https://www.erreticonsulting.com/servizi/modello-231/): realizzazione del modello di organizzazione, gestione e controllo D.Lgs 231/2001, integrazione con ISO 45001, 14001, 37001 e 27001, canale whistleblowing (D.Lgs 24/2023), incarico di Organismo di Vigilanza assunto dal Dr. Tanzi.
 - [Sicurezza sul lavoro e formazione](https://www.erreticonsulting.com/servizi/sicurezza-sul-lavoro/): adempimenti D.Lgs 81/08 (DVR, rischio rumore, chimico, vibrazioni, POS), incarico RSPP, corsi per lavoratori, preposti, squadre d'emergenza, carrelli elevatori e piattaforme elevabili secondo l'Accordo Stato-Regioni del 2025.
 - [Alimentare e filiera](https://www.erreticonsulting.com/servizi/alimentare/): autocontrollo HACCP, IFS Logistics, BRC, produzione biologica (Reg. UE 2018/848).
 - [Prodotto, finanza e gestione](https://www.erreticonsulting.com/servizi/prodotto-finanza-gestione/): marcatura CE di serramenti e strutture (EN 1090, EN ISO 3834), ricerca e richiesta di finanziamenti, check-up economico-finanziario e organizzativo.
+
+## Controlli e prescrizioni
+Assistenza alle aziende che hanno ricevuto un verbale o una prescrizione (sicurezza sul lavoro, HACCP): https://www.erreticonsulting.com/controlli-e-prescrizioni/
 
 ## Metodo
 Quattro fasi con un tecnico sempre presente: documentazione su misura, addestramento del personale, verifica dell'applicazione, audit con l'ente di certificazione.
@@ -20,7 +24,7 @@ Quattro fasi con un tecnico sempre presente: documentazione su misura, addestram
 ## Contatti
 - Sede operativa: Via Willy Brandt 3/A, 43124 Parma
 - Sede legale: Stradello Monte Cavallo 6, 43124 Parma
-- Cellulare: +39 335 836 2857 · Ufficio: +39 0521 233216
+- Cellulare e WhatsApp: +39 335 836 2857 · Ufficio: +39 0521 233216
 - Email: erreticonsulting.ufficio@gmail.com · PEC: erreticonsultingsrls@pec.it
 - Orari: lunedì–venerdì 8:30–12:30 e 14:00–18:00
 - P. IVA e C.F. 02928270343

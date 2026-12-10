@@ -271,6 +271,12 @@ table.t td.strong{font-weight:600}
 .modal-box iframe,.modal-box video{width:100%;height:100%;border:0}
 .modal-close{position:absolute;top:-56px;right:0;width:48px;height:48px;border-radius:999px;border:1.5px solid var(--cream);background:transparent;color:var(--cream);font-size:26px;cursor:pointer}
 
+/* WhatsApp fisso */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 18px;border-radius:999px;background:#1F7A46;color:#fff;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 12px 28px -10px rgba(16,15,11,.55);transition:transform .2s,background .2s}
+.wa-float:hover{color:#fff;background:#17633A;transform:translateY(-2px)}
+.wa-float svg{width:24px;height:24px}
+@media (max-width:720px){.wa-float{right:14px;bottom:14px;padding:0;width:56px;justify-content:center}.wa-float span{position:absolute;left:-10000px}}
+
 /* Animazioni */
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .reveal.in{opacity:1;transform:none}
